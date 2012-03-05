@@ -2,6 +2,7 @@ What mailboxer adds to you is a core for sending messages. Just by adding "act_a
 
 Mailboxer was created as a part of [SocialStream](https://github.com/ging/social_stream), a core to build social networks. As mailboxer is already integrated there, is a good start point to you. If you have serious problems understanding what goes now, please consider following some tutorials regarding rails 3.1, gems and engines, wich will surely be helpful.
 
+
 The best way to do it ruby-like and restful is to create two controllers: `ConversationsController` and `MessagesController`
 
 To add your routes in config/routes.rb ([example](https://github.com/ging/social_stream/blob/master/base/config/routes.rb#L67)):
@@ -15,8 +16,11 @@ Rails.application.routes.draw do
 end
 ```
 
+
 Your `ConversationsControllers` should look like [this](https://github.com/ging/social_stream/blob/master/base/app/controllers/conversations_controller.rb).
+
 Your `MessagesControllers` should look like [this](https://github.com/ging/social_stream/blob/master/base/app/controllers/messages_controller.rb).
+
 
 Please, notice that there are parts of the code not related with mailboxer, as the line 
 
