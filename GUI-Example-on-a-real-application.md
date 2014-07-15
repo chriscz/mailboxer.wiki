@@ -5,7 +5,7 @@ Mailboxer was created as a part of [SocialStream](https://github.com/ging/social
 
 The best way to do it ruby-like and restful is to create two controllers: `ConversationsController` and `MessagesController`
 
-To add your routes in config/routes.rb ([example](https://github.com/ging/social_stream/blob/master/base/config/routes.rb#L67)):
+To add your routes in config/routes.rb ([example](https://github.com/ging/social_stream/blob/master/base/config/routes.rb#L81)):
 
 ```ruby
 Rails.application.routes.draw do
